@@ -17,5 +17,5 @@ BS Computer Science graduate from the University of Balochistan, working across 
 - [rabani-portfolio](https://github.com/rabanibaloch3/rabani-portfolio) — my portfolio website
 
 ## Connect
-- LinkedIn: https://www.linkedin.com/in/ghulam-rabbani-85938bb1
+- LinkedIn: https://www.linkedin.com/in/rabbani-baloch
 - Email: rabanibaloch4@gmail.com
